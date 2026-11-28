@@ -1,16 +1,6 @@
 <div id="firewall-tab"></div>
 
-<div id="lister" style="font-size: large; float: right;">
-    <a href="/show/listing/firewall/firewall" title="List">
-        <i class="btn btn-default tab-btn fa fa-list-alt"></i>
-    </a>
-</div>
-<div id="report_btn" style="font-size: large; float: right;">
-    <a href="/show/report/firewall/firewall_report" title="Report">
-        <i class="btn btn-default tab-btn fa fa-bar-chart-o"></i>
-    </a>
-</div>
-<h2><i class="fa fa-fire-alt"></i> <span data-i18n="firewall.firewall"></span></h2>
+<h2><span data-i18n="firewall.firewall"></span></h2>
 
 <div id="firewall-msg" data-i18n="listing.loading" class="col-lg-12 text-center"></div>
 
