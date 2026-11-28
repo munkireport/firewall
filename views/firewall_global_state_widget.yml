@@ -2,15 +2,19 @@ type: button
 widget_id: firewall_global_state-widget
 api_url: /module/firewall/get_global_state
 i18n_title: firewall.globalstate
+i18n_tooltip: firewall.tooltips.firewall_state
 icon: fa-fire
 listing_link: /show/listing/firewall/firewall
 buttons:
   - label: off
     i18n_label: disabled
     class: btn-danger
+    search_component: fw_global_off
   - label: limited
     i18n_label: enabled
     class: btn-warning
+    search_component: fw_global_limited
   - label: block_all
     i18n_label: firewall.block_all_listing
     class: btn-success
+    search_component: fw_global_block_all

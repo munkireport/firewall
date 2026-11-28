@@ -1,1 +1,5 @@
-{"name":"munkireport/firewall","license":"MIT","description":"Firewall module for munkireport."}
+{
+    "name": "munkireport/firewall",
+    "description": "Firewall module for munkireport.",
+    "license": "MIT"
+}

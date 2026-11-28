@@ -1,6 +1,6 @@
-i18n_title: firewall.reporttitle
+i18n_title: firewall.firewall
 js_link: module/firewall/js/firewall
-not_null_column: globalstate
+# not_null_column: globalstate
 table:
     -
         column: machine.computer_name
@@ -14,18 +14,22 @@ table:
         column: firewall.globalstate
         i18n_header: firewall.globalstate
         formatter: format_firewall_global_state
+        filter: firewall_global_state_filter
     -
         column: firewall.stealthenabled
         i18n_header: firewall.stealthenabled
         formatter: binaryEnabledDisabled
+        filter: firewall_stealth_filter
     -
         column: firewall.allowsignedenabled
         i18n_header: firewall.allowsignedenabled
         formatter: binaryYesNo
+        filter: firewall_allowsigned_filter
     -
         column: firewall.allowdownloadsignedenabled
         i18n_header: firewall.allowdownloadsignedenabled
         formatter: binaryYesNo
+        filter: firewall_allowdownloadsigned_filter
     -
         column: firewall.loggingenabled
         i18n_header: firewall.loggingenabled
