@@ -2,12 +2,15 @@ type: button
 widget_id: firewall_stealthenabled-widget
 api_url: /module/firewall/get_stealthenabled
 i18n_title: firewall.stealthenabled_widget
+i18n_tooltip: firewall.tooltips.stealth_mode
 icon: fa-user-secret
 listing_link: /show/listing/firewall/firewall
 buttons:
   - label: off
     i18n_label: disabled
-    class: btn-danger 
+    class: btn-danger
+    search_component: fw_stealth_off
   - label: on
     i18n_label: enabled
     class: btn-success
+    search_component: fw_stealth_on

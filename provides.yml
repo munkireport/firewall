@@ -1,3 +1,4 @@
+icon: fa-fire-alt
 client_tabs:
     firewall-tab: { view: 'firewall_tab', i18n: 'firewall.firewall', badge: 'firewall-cnt' }
 listings:
